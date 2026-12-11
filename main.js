@@ -1,5 +1,5 @@
-(() => {
-  let walker = document.createTreeWalker(document.documentElement, 133);
+(d => {
+  let walker = d.createTreeWalker(d.documentElement, 133);
   let elementCounter = 0;
   let textCounter = 0;
   let commentCounter = 0;
@@ -22,4 +22,4 @@
     ["TEXT_NODE", textCounter],
     ["COMMENT_NODE", commentCounter]
   ].concat(Object.entries(tagCounter).sort((a, b) => a[1] < b[1] ? 1 : -1));
-})();
+})(document);

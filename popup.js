@@ -5,7 +5,7 @@ chrome.tabs.query({ active: !0, currentWindow: !0 }, tab =>
     files: ["main.js"]
   }, results => {
     let d = document;
-    let result = results[0];
+    let result = results[0].result;
     let i = 0;
     while (i < result.length)
       d.body.appendChild(d.createElement("p")).textContent = result[i][0] + "\n" + result[i][1],
